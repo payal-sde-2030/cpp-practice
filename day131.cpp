@@ -24,7 +24,7 @@ bool foundSecond = false ;
 
 int main () {
 
-    vector <int> numbers = {5, 5, 4, 4, 3} ;
+    vector <int> numbers = {-5, -2, -3, 4} ; 
 
     int result = findSecondLarget(numbers) ;
 
